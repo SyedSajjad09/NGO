@@ -1,0 +1,65 @@
+{
+  "home": {
+    "badge": "Transforming Lives Together",
+    "title": "Empowering Dreams, Building Futures",
+    "subtitle": "Join us in providing education, skills, and hope to orphan girls and widows across Pakistan. Every contribution creates a lasting impact.",
+    "donateNow": "Donate Now",
+    "exploreCampaigns": "Explore Campaigns",
+    "stats": {
+      "lives": "Lives Transformed",
+      "campaigns": "Active Campaigns",
+      "raised": "Funds Raised",
+      "impact": "Success Rate"
+    },
+    "stories": {
+      "title": "Stories of Hope & Transformation",
+      "subtitle": "Real journeys of courage, resilience, and success",
+      "aisha": {
+        "title": "Sakina's Journey: From Orphan to Engineer",
+        "text": "At 12, Sakina lost her parents in a tragic accident. With no means to continue her education, her dreams seemed shattered. Through our scholarship program, she completed her engineering degree. Today, at 24, she works at a leading tech company and sponsors three other girls' education.",
+        "impact": "Now mentoring 15+ students"
+      },
+      "fatima": {
+        "title": "Umama's Resilience: A Widow's New Beginning",
+        "text": "Widowed at 28 with three young children, Umama struggled to make ends meet. Our skills training program taught her tailoring and business management. She now runs a successful boutique, employs 5 women, and provides for her family with dignity.",
+        "impact": "Generating PKR 80,000/month"
+      }
+    },
+    "campaigns": {
+      "title": "Featured Campaigns",
+      "subtitle": "Support our ongoing initiatives making real difference",
+      "education": {
+        "title": "Girls Education Fund",
+        "desc": "Providing complete scholarships including books, uniforms, and tuition for 500 orphan girls from class 1 to university level"
+      },
+      "skills": {
+        "title": "Skills Development Program",
+        "desc": "Training widows in tailoring, embroidery, computer skills, and small business management for economic independence"
+      },
+      "health": {
+        "title": "Healthcare Support",
+        "desc": "Free medical care, monthly checkups, and emergency treatments for underprivileged families in rural areas"
+      }
+    },
+    "why": {
+      "title": "Why Support Hope Foundation",
+      "transparent": {
+        "title": "100% Transparency",
+        "desc": "Every rupee tracked and reported. View real-time fund allocation and impact reports. Your trust is our foundation."
+      },
+      "impactful": {
+        "title": "Proven Impact",
+        "desc": "98% of our beneficiaries become self-reliant within 2 years. Real stories, measurable outcomes, lasting change."
+      },
+      "compassionate": {
+        "title": "Community Driven",
+        "desc": "Working directly with local communities to understand needs and create sustainable solutions that truly work."
+      }
+    },
+    "cta": {
+      "title": "Ready to Make a Difference?",
+      "subtitle": "Your donation today can transform someone's tomorrow. Join thousands of donors creating lasting change.",
+      "button": "Start Giving Today"
+    }
+  }
+}
